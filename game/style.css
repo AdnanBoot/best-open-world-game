@@ -1,0 +1,33 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0d1526;
+  height: 100%;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+#wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 10px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #123a5c;
+  image-rendering: auto;
+}
+
+#hint {
+  color: #9fb4d8;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
